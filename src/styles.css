@@ -1,0 +1,65 @@
+body{
+    background-color: #242424;
+}
+
+.cell {
+    height: 50px;
+    width: 50px;
+    background-color: aliceblue;
+    border: 3px solid black;
+}
+
+.field {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: auto;
+    margin: 0 auto; /* This centers the grid horizontally */
+    text-align: center;
+    width: 280px;
+}
+
+.container, #root {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100vw;
+    align-items: center;
+    align-content: center;
+}
+
+.title, .description {
+    /* margin-left: 70px; */ /* Remove this for centering */
+    text-align: center;
+}
+
+input{
+    margin-top: 20px;
+    margin-left: 20px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: none;
+    border: 2px solid #727279;
+}
+
+@media only screen and (width >= 600px){
+    input{
+        position: absolute;
+        top: 0;
+        left: 0;
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+}
+
+@media only screen and (width < 600px){
+    input{
+        margin-top: 50px;
+        margin-left: 0px;
+    }
+}
+
+.cell{
+    color: black;
+    font-size: 30px;
+    padding-top: 3px;
+}
